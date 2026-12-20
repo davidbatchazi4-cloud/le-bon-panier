@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supérette Le Bon Panier - Cocody</title>
+<meta name="description" content="Supérette fictive, projet académique ISE 1 E, Groupe 15.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.jpg">
+<style>
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #222; background: #fff; line-height: 1.5; }
+  .page { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+  header { text-align: center; padding: 26px 0 10px; }
+  header img { width: 220px; max-width: 70%; }
+  header p { margin: 4px 0 0; font-family: Georgia, serif; font-style: italic; color: #c25a12; font-size: 1.1em; }
+  nav { text-align: center; border-top: 2px solid #183b32; border-bottom: 1px solid #d5e2db; padding: 8px 0; margin-bottom: 8px; }
+  nav a { color: #183b32; text-decoration: none; margin: 0 9px; font-size: .95em; white-space: nowrap; }
+  h2 { font-family: Georgia, serif; color: #183b32; font-size: 1.35em; margin: 30px 0 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 6px 4px; border-bottom: 1px solid #e3ebe6; }
+  td:last-child { text-align: right; }
+  .rayons { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .rayon { border: 1px solid #d5e2db; padding: 10px 12px; }
+  .rayon b { color: #16845b; display: block; }
+  .rayon span { font-size: .88em; color: #555; }
+  .promo td:nth-child(2) { color: #888; text-decoration: line-through; }
+  .promo td:last-child { color: #c25a12; font-weight: bold; }
+  iframe { box-sizing: border-box; width: 100%; height: 260px; border: 1px solid #d5e2db; }
+  .contact a { color: #16845b; }
+  .whatsapp { display: inline-block; background: #16845b; color: #fff !important; padding: 9px 18px; text-decoration: none; margin-top: 6px; }
+  footer { margin: 34px 0 0; padding: 14px 0 24px; border-top: 1px solid #d5e2db; text-align: center; font-size: .85em; color: #777; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <img src="logo.jpg" alt="Logo de la supérette Le Bon Panier">
+  <p>Le Bon Panier, tout près de chez vous</p>
+</header>
+
+<nav>
+  <a href="#apropos">À propos</a>
+  <a href="#horaires">Horaires</a>
+  <a href="#rayons">Nos rayons</a>
+  <a href="#promotions">Promotions</a>
+  <a href="#acces">Nous trouver</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <p>Le Bon Panier est une supérette de quartier installée à la Riviera 2, à Cocody. On y trouve les produits du quotidien :
+  riz, huile, boissons, produits laitiers, pain frais, hygiène et entretien, à des prix justes et sans faire de longs trajets.</p>
+  <p>Nos valeurs tiennent en trois mots : <b>qualité</b> des produits, <b>proximité</b> avec les familles du quartier,
+  et <b>bon prix</b> toute l'année. Notre équipe vous accueille à la caisse, en rayon et à la réception des livraisons.</p>
+</section>
+
+<section id="horaires">
+  <h2>Horaires d'ouverture</h2>
+  <table>
+    <tr><td>Lundi au samedi</td><td>7 h 00 - 22 h 00</td></tr>
+    <tr><td>Dimanche et jours fériés</td><td>8 h 00 - 20 h 00</td></tr>
+  </table>
+</section>
+
+<section id="rayons">
+  <h2>Nos rayons</h2>
+  <div class="rayons">
+    <div class="rayon"><b>Produits alimentaires</b><span>Riz 5 kg et 25 kg, pâtes, farine, tomate concentrée</span></div>
+    <div class="rayon"><b>Épicerie</b><span>Huile 1 L et 5 L, sucre, sel, cubes d'assaisonnement</span></div>
+    <div class="rayon"><b>Boissons</b><span>Eau minérale, jus d'orange et de bissap, sodas, café</span></div>
+    <div class="rayon"><b>Produits laitiers</b><span>Lait en poudre, lait concentré, yaourts, beurre, fromage</span></div>
+    <div class="rayon"><b>Boulangerie</b><span>Pain baguette, pain de mie, croissants</span></div>
+    <div class="rayon"><b>Produits surgelés</b><span>Poisson chinchard, cuisses de poulet, légumes</span></div>
+    <div class="rayon"><b>Hygiène et beauté</b><span>Savon, dentifrice, gel douche</span></div>
+    <div class="rayon"><b>Bébé</b><span>Couches, lait infantile, lingettes</span></div>
+    <div class="rayon"><b>Produits d'entretien</b><span>Lessive, eau de Javel, liquide vaisselle</span></div>
+  </div>
+</section>
+
+<section id="promotions">
+  <h2>Promotions de la semaine</h2>
+  <table class="promo">
+    <tr><td>Riz brisé 5 kg</td><td>3 400 F</td><td>3 150 F</td></tr>
+    <tr><td>Lait concentré sucré 397 g</td><td>850 F</td><td>750 F</td></tr>
+    <tr><td>Pâtes spaghetti 500 g</td><td>450 F</td><td>400 F</td></tr>
+    <tr><td>Eau minérale 1,5 L</td><td>350 F</td><td>300 F</td></tr>
+  </table>
+</section>
+
+<section id="acces">
+  <h2>Nous trouver</h2>
+  <p>Riviera 2, Cocody - Abidjan</p>
+  <iframe src="https://www.google.com/maps?q=Riviera%202%2C%20Cocody%2C%20Abidjan&amp;output=embed" loading="lazy" title="Carte : Riviera 2, Cocody"></iframe>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Téléphone : +225 07 00 00 00 00 (numéro fictif)<br>
+  E-mail : contact@lebonpanier.example (adresse fictive)<br>
+  Facebook et Instagram : bientôt</p>
+  <a class="whatsapp" href="https://wa.me/?text=Bonjour%20Le%20Bon%20Panier">Nous écrire sur WhatsApp</a>
+</section>
+
+<footer>
+  Supérette Le Bon Panier - Riviera 2, Cocody<br>
+  Entreprise fictive, projet académique ISE 1 E, Groupe 15
+</footer>
+
+</div>
+</body>
+</html>
